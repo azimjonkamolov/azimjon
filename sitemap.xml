@@ -1,4 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://azimjon.netlify.app/</loc><lastmod>2026-12-04</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://azimjon.netlify.app/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azimjon.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://azimjon.netlify.app/uz/"/>
+  </url>
+  <url>
+    <loc>https://azimjon.netlify.app/uz/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://azimjon.netlify.app/"/>
+    <xhtml:link rel="alternate" hreflang="uz" href="https://azimjon.netlify.app/uz/"/>
+  </url>
 </urlset>
