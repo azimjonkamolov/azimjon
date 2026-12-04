@@ -100,6 +100,11 @@ dt { color: var(--muted); font-size: 14px; font-weight: 600; text-transform: upp
   flex: none; align-self: flex-start; white-space: nowrap; font-size: 13px; font-weight: 600; color: var(--ink);
   border: 1px solid var(--accent); border-radius: 999px; padding: 3px 10px;
 }
+h3.sub {
+  font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+  color: var(--muted); margin: 30px 0 12px;
+}
+h3.sub:first-of-type { margin-top: 0; }
 .more a, .links a, .list a { color: var(--ink); text-decoration-color: var(--accent); text-underline-offset: 3px; }
 
 .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
@@ -132,6 +137,6 @@ a.card:hover { transform: translateY(-3px); border-color: var(--accent); }
   .facts div, .list li { grid-template-columns: 1fr; gap: 6px; }
   .block { padding-top: 48px; padding-bottom: 48px; }
 }
-@media (max-width: 400px) {
-  nav a[href="#research"] { display: none; }
+@media (max-width: 520px) {
+  nav a[href="#research"], nav a[href="#experience"] { display: none; }
 }
