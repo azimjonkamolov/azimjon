@@ -100,6 +100,13 @@ dt { color: var(--muted); font-size: 14px; font-weight: 600; text-transform: upp
   flex: none; align-self: flex-start; white-space: nowrap; font-size: 13px; font-weight: 600; color: var(--ink);
   border: 1px solid var(--accent); border-radius: 999px; padding: 3px 10px;
 }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 18px; }
+.gallery figure {
+  background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden;
+}
+.gallery img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; object-position: center 30%; }
+.gallery figcaption { padding: 14px 18px 18px; color: var(--muted); font-size: 15px; }
+.gallery figcaption strong { display: block; color: var(--ink); font-size: 15px; margin-bottom: 2px; }
 h3.sub {
   font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
   color: var(--muted); margin: 30px 0 12px;
